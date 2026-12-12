@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "devDependencies": {
-    "@babel/cli": "^7.16.7",
+    "@babel/cli": "^8.1.7",
     "@babel/preset-env": "^7.16.7",
     "@tailwindcss/forms": "^0.4.0",
     "@tailwindcss/line-clamp": "^0.3.1",
