@@ -25,5 +25,5 @@ whitenoise>=5.3.0,<7.0
 pydantic>=1.10,<2.0
 crossrefapi>=1.5,<2
 simplejson
-sentry-sdk
+sentry-sdk>=3
 relaton==0.2.32
